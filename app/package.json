@@ -1,6 +1,9 @@
 {
   "name": "fiap-todo-api",
   "version": "1.0.0",
+  "engines": {
+    "node": ">= 26 <27"
+  },
   "description": "Todo List API for FIAP CI/CD course",
   "main": "src/server.js",
   "scripts": {
@@ -19,7 +22,13 @@
       "!src/server.js"
     ]
   },
-  "keywords": ["fiap", "cicd", "todo", "api", "express"],
+  "keywords": [
+    "fiap",
+    "cicd",
+    "todo",
+    "api",
+    "express"
+  ],
   "author": "FIAP Student",
   "license": "MIT",
   "dependencies": {
